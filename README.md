@@ -1,0 +1,33 @@
+# Heirloom
+
+An old apple farm above the Hudson. Hattie Van Wyck came up from the city to sell it, and picks, climbs and fills crates instead.
+
+This is an early look: the first orchard in the fall, the first jobs, one long ladder. Planting, pruning, the four seasons, cider making and the market are being built and will turn up here one after the other.
+
+**Play: https://roygbiv36.github.io/heirloom/**
+
+| | Keyboard and mouse | Controller | Touch |
+|---|---|---|---|
+| Walk, run | W A S D, Shift | Left stick | Left thumb |
+| Look round | Mouse | Right stick | Right thumb |
+| Pick, tip, climb: the next job | E | X | Hand |
+| Left hand, right hand | J, K | LT, RT | Tap left or right |
+| Jump, down | Space, C | A, B | Arrows |
+| Pause | Esc | Start | Top right |
+
+This repo holds only the finished build.
+
+## The Game Channel
+
+This is one of the games on the **[Game Channel](https://roygbiv36.github.io/game-channel/)**, one page that always loads the newest build of every game and works with a controller, a keyboard or a touch screen ([its repo](https://github.com/roygbiv36/game-channel)).
+
+| | | Page | Repo |
+|---|---|---|---|
+| **Heirloom** (this one) | An old apple farm in the Hudson Valley. Early look: the first orchard is open | [Play](https://roygbiv36.github.io/heirloom/) | [heirloom](https://github.com/roygbiv36/heirloom) |
+| **Maud Goes to Sea** | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Three of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
+| **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
+| **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
+| **Tilled** | A farming strategy board game with a 3D board | [Play](https://roygbiv36.github.io/tilled/) | [tilled](https://github.com/roygbiv36/tilled) |
+| **Loose Ends** | A paper octopus with her string cut, and eight islands to tie back together | [Play](https://roygbiv36.github.io/loose-ends/) | [loose-ends](https://github.com/roygbiv36/loose-ends) |
+| **The Lamp-Lighting Machine** | An animated old-time machine that lights one lamp | [Watch](https://roygbiv36.github.io/rube-goldberg/) | [rube-goldberg](https://github.com/roygbiv36/rube-goldberg) |
+| **Game Channel** | All of them on one page | [Open](https://roygbiv36.github.io/game-channel/) | [game-channel](https://github.com/roygbiv36/game-channel) |
