@@ -17,6 +17,8 @@ This is an early look: the first orchard in the fall, the first jobs, one long l
 
 This repo holds only the finished build.
 
+Who recorded the sounds, and under which licence: [CREDITS.md](CREDITS.md).
+
 ## The Game Channel
 
 This is one of the games on the **[Game Channel](https://roygbiv36.github.io/game-channel/)**, one page that always loads the newest build of every game and works with a controller, a keyboard or a touch screen ([its repo](https://github.com/roygbiv36/game-channel)).
