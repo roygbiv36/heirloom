@@ -104,3 +104,7 @@ All were cut to the moments used, freed of rumble, evened out in loudness and en
 - "Coin Rolling 2" by humanoide7000 (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/329032/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: coinroll.
 - "Coin Rolling 1" by humanoide7000 (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/329033/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: coinroll.
 - "Church Bell" by CosmicEmbers (Freesound), CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/). https://freesound.org/s/160689/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: bell.
+- "Silver Quarter 1" by greenvwbeetle (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/423335/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: coinwood.
+- "Silver Quarter 5" by greenvwbeetle (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/423341/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: coinwood.
+- "Silver Quarter 7" by greenvwbeetle (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/423344/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: coinwood.
+- "Purr2a.wav" by Buskieboy (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/126151/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: bed_purr.

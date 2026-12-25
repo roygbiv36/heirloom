@@ -107,3 +107,4 @@ All were cut to the moments used, freed of rumble, evened out in loudness and en
 - "Silver Quarter 1" by greenvwbeetle (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/423335/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: coinwood.
 - "Silver Quarter 5" by greenvwbeetle (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/423341/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: coinwood.
 - "Silver Quarter 7" by greenvwbeetle (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/423344/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: coinwood.
+- "Purr2a.wav" by Buskieboy (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/126151/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: bed_purr.
