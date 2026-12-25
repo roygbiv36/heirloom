@@ -2,7 +2,7 @@
 
 An old apple farm above the Hudson. Hattie Van Wyck came up from the city to sell it, and picks, climbs and fills crates instead.
 
-This is an early look: the first orchard in the fall, the first jobs, one long ladder. Planting, pruning, the four seasons, cider making and the market are being built and will turn up here one after the other.
+This is an early look: the first orchard in the fall, the first jobs, one long ladder, and an old cider press in the barn. On the third morning a barrow of windfalls stands by the stand: crush them, fold them into six cloths, walk the long bar round until the juice runs, and sell two jugs. Planting, pruning, the four seasons and the market are being built and will turn up here one after the other.
 
 **Play: https://roygbiv36.github.io/heirloom/**
 
